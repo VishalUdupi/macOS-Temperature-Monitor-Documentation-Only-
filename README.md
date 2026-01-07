@@ -67,6 +67,12 @@ Under normal operation:
 
 The design supports long-running usage.
 
+**# Screenshot**
+
+Example Screenshot attached below
+<img width="137" height="59" alt="image" src="https://github.com/user-attachments/assets/9fbfe3c6-9bba-4424-8938-82b08ff57f53" />
+
+
 ## Limitations
 
 The project intentionally limits scope:
